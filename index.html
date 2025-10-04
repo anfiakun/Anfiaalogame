@@ -1,0 +1,28 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rialo Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="logo.png" alt="Rialo Logo" class="logo">
+    <h1>Rialo Shooter 🚀</h1>
+  </header>
+
+  <canvas id="game" width="480" height="640"></canvas>
+  <div id="hud">
+    <span>Score: <span id="score">0</span></span> | 
+    <span>Highscore: <span id="highscore">0</span></span>
+  </div>
+
+  <div id="controls">
+    <button onclick="moveLeft()">⬅️</button>
+    <button onclick="shoot()">🔫</button>
+    <button onclick="moveRight()">➡️</button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
